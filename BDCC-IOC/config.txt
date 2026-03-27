@@ -1,0 +1,3 @@
+net.nacif.ext.DaoImplV2
+net.nacif.metier.MetierImpl
+
